@@ -1,0 +1,10 @@
+# Code owners (ISO 27001 A.5.15, A.8.4, A.8.32). Source: DL-ISMS-REG-016 GitHub Access Matrix.
+# The org ruleset iso-prod-default-branch requires an approval from a code owner
+# before a pull request merges to the default branch. Any one listed team member may approve;
+# GitHub never lets authors approve their own pull request.
+
+# Default owners
+*           @Dynamic-Labs-AI/onesuite-dev @Dynamic-Labs-AI/devops
+
+# CI/CD pipelines and repository settings: DevSecOps approval required
+/.github/   @Dynamic-Labs-AI/devops
